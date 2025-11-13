@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculadora Notación Polaca</title>
+
+  <style>
+    body {
+      background:#1d1f28;
+      color:white;
+      font-family: Arial;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      padding:20px;
+    }
+    input, button {
+      margin:5px 0;
+      padding:8px;
+      width:100%;
+      max-width:400px;
+      background:#2a2d3a;
+      border:none;
+      color:white;
+    }
+    #historial {
+      background:#2a2d3a;
+      width:100%;
+      max-width:400px;
+      min-height:120px;
+      padding:10px;
+      margin-top:15px;
+      white-space:pre-wrap;
+    }
+    #resultado {
+      margin-top:10px;
+      font-size:18px;
+      font-weight:bold;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Calculadora Notación Polaca</h1>
+
+  <label for="polaca">Notación Polaca:</label>
+  <input id="polaca" type="text" placeholder="+ 3 4">
+
+  <label for="normal">Notación Normal:</label>
+  <input id="normal" type="text" placeholder="3 + 4">
+
+  <button id="guardar">Guardar en historial</button>
+
+  <div id="resultado"></div>
+
+  <h3>Historial:</h3>
+  <div id="historial"></div>
+
+  <!-- Webpack genera este bundle -->
+  <script src="bundle.js"></script>
+</body>
+</html>
